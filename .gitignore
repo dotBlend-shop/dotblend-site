@@ -4,3 +4,5 @@ auto_publish.py
 logs/
 __pycache__/
 PENDING_CHANGES.diff
+biscuit_cloud.py
+build_products.py
